@@ -10,6 +10,12 @@ STM32F103C8T6 驱动四个麦克纳姆轮。Android 应用通过蓝牙发送平�
 
 首次接线请核对技术文档第 2.4 节的引脚、轮序和供电。上电后保持底盘静止，等待 IMU 标定完成。
 
+## Android 应用截图
+
+| 遥控主界面 | 帮助页 |
+| :---: | :---: |
+| <img src="docs/screenshots/android-dashboard.png" alt="Android 遥控主界面，显示四轮转速、模式按钮和摇杆" width="320"> | <img src="docs/screenshots/android-help.png" alt="Android 帮助页，说明操作和仪表图标" width="320"> |
+
 ## 工程目录与阅读顺序
 
 先读 [main.c](Core/Src/main.c) 里的 `App_Init()` 和 `App_Loop()` 两处调用，再打开 [app_main.cpp](App/app_main.cpp) 的末尾。读懂主循环后，按你关心的问题往下找。
