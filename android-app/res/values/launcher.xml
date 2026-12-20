@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Car Remote</string>
+    <color name="launcher_background">#E5E9F9</color>
+</resources>

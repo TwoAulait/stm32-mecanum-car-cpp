@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1532"><defs><marker id="f" markerWidth="7" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#355497"/></marker><marker id="r" markerWidth="7" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#076748"/></marker></defs><rect width="100%" height="100%" fill="white"/><g font-family="Arial, Microsoft YaHei, sans-serif"><rect x="0" y="8" width="1280" height="58" rx="3" fill="#fff" stroke="none"/><text x="640" y="48.56" font-size="34" text-anchor="middle" font-weight="700" fill="#1c2943">图 3-3　固件数据流图</text>
+<rect x="0" y="69" width="1280" height="39" rx="3" fill="#fff" stroke="none"/><text x="640" y="95.64" font-size="21" text-anchor="middle" font-weight="400" fill="#1c2943">从左上角沿蓝色箭头折返阅读　　绿色虚线为传感器输入　　框内上行标明作用域</text>
+<rect x="24" y="142" width="356" height="112" rx="13" fill="#edf2fc" stroke="#d4ddee"/><text x="202" y="198.34" font-size="1" text-anchor="middle" font-weight="700" fill="#1c2943"></text>
+<rect x="30" y="157.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="202" y="176.44" font-size="16" text-anchor="middle" font-weight="400" fill="#355497">BluetoothSerial.c · rx_queue</text>
+<rect x="30" y="184.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="202" y="204.8" font-size="20" text-anchor="middle" font-weight="700" fill="#1c2943">BluetoothSerial_ReadByte()</text>
+<rect x="30" y="211.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="202" y="231.8" font-size="20" text-anchor="middle" font-weight="400" fill="#1c2943">byte</text>
+<rect x="462" y="142" width="356" height="112" rx="13" fill="#edf2fc" stroke="#d4ddee"/><text x="640" y="198.34" font-size="1" text-anchor="middle" font-weight="700" fill="#1c2943"></text>
+<rect x="468" y="157.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="640" y="176.44" font-size="16" text-anchor="middle" font-weight="400" fill="#355497">CommandParser · parser</text>
+<rect x="468" y="184.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="640" y="204.8" font-size="20" text-anchor="middle" font-weight="700" fill="#1c2943">parser.push(byte, command)</text>
+<rect x="468" y="211.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="640" y="231.8" font-size="20" text-anchor="middle" font-weight="400" fill="#1c2943">Command command</text>
+<rect x="900" y="142" width="356" height="112" rx="13" fill="#edf2fc" stroke="#d4ddee"/><text x="1078" y="198.34" font-size="1" text-anchor="middle" font-weight="700" fill="#1c2943"></text>
+<rect x="906" y="157.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="1078" y="176.44" font-size="16" text-anchor="middle" font-weight="400" fill="#355497">DriveTask · driveTask</text>
+<rect x="906" y="184.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="1078" y="204.8" font-size="20" text-anchor="middle" font-weight="700" fill="#1c2943">driveTask.accept()</text>
+<rect x="906" y="211.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="1078" y="231.8" font-size="20" text-anchor="middle" font-weight="400" fill="#1c2943">ChassisVelocity velocity</text>
+<path d="M380 198 L462 198" stroke="#355497" stroke-width="2"  marker-end="url(#f)" />
+<path d="M818 198 L900 198" stroke="#355497" stroke-width="2"  marker-end="url(#f)" />
+<path d="M1078 254 L1078 496" stroke="#355497" stroke-width="2"  marker-end="url(#f)" />
+<rect x="917" y="348" width="322" height="34" rx="3" fill="#fff" stroke="none"/><text x="1078" y="371.8" font-size="20" text-anchor="middle" font-weight="700" fill="#355497">velocity</text>
+<rect x="900" y="496" width="356" height="112" rx="13" fill="#edf2fc" stroke="#d4ddee"/><text x="1078" y="552.34" font-size="1" text-anchor="middle" font-weight="700" fill="#1c2943"></text>
+<rect x="906" y="511.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="1078" y="530.44" font-size="16" text-anchor="middle" font-weight="400" fill="#355497">MecanumChassis · chassis</text>
+<rect x="906" y="538.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="1078" y="558.8" font-size="20" text-anchor="middle" font-weight="700" fill="#1c2943">chassis.requestVelocity()</text>
+<rect x="906" y="565.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="1078" y="585.8" font-size="20" text-anchor="middle" font-weight="400" fill="#1c2943">requestedVelocity</text>
+<rect x="462" y="496" width="356" height="112" rx="13" fill="#edf2fc" stroke="#d4ddee"/><text x="640" y="552.34" font-size="1" text-anchor="middle" font-weight="700" fill="#1c2943"></text>
+<rect x="468" y="511.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="640" y="530.44" font-size="16" text-anchor="middle" font-weight="400" fill="#355497">MecanumChassis::update()</text>
+<rect x="468" y="538.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="640" y="558.12" font-size="18" text-anchor="middle" font-weight="700" fill="#1c2943">velocity = requestedVelocity</text>
+<rect x="468" y="565.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="640" y="585.8" font-size="20" text-anchor="middle" font-weight="400" fill="#1c2943">ChassisVelocity velocity</text>
+<rect x="24" y="496" width="356" height="112" rx="13" fill="#edf2fc" stroke="#d4ddee"/><text x="202" y="552.34" font-size="1" text-anchor="middle" font-weight="700" fill="#1c2943"></text>
+<rect x="30" y="511.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="202" y="530.44" font-size="16" text-anchor="middle" font-weight="400" fill="#355497">HeadingController · headingController</text>
+<rect x="30" y="538.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="202" y="558.8" font-size="20" text-anchor="middle" font-weight="700" fill="#1c2943">correctionRadPerSec()</text>
+<rect x="30" y="565.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="202" y="585.8" font-size="20" text-anchor="middle" font-weight="400" fill="#1c2943">velocity.leftYawRadPerSec</text>
+<path d="M900 552 L818 552" stroke="#355497" stroke-width="2"  marker-end="url(#f)" />
+<path d="M462 552 L380 552" stroke="#355497" stroke-width="2"  marker-end="url(#f)" />
+<rect x="462" y="322" width="356" height="112" rx="13" fill="#e7f4ed" stroke="#d4ddee"/><text x="640" y="378.34" font-size="1" text-anchor="middle" font-weight="700" fill="#1c2943"></text>
+<rect x="468" y="337.5" width="344" height="27" rx="3" fill="#e7f4ed" stroke="none"/><text x="640" y="356.44" font-size="16" text-anchor="middle" font-weight="400" fill="#076748">Mpu6050.c → updateHeading()</text>
+<rect x="468" y="364.5" width="344" height="27" rx="3" fill="#e7f4ed" stroke="none"/><text x="640" y="384.8" font-size="20" text-anchor="middle" font-weight="700" fill="#076748">Mpu6050_Poll()</text>
+<rect x="468" y="391.5" width="344" height="27" rx="3" fill="#e7f4ed" stroke="none"/><text x="640" y="411.8" font-size="20" text-anchor="middle" font-weight="400" fill="#076748">Mpu6050Sample sample</text>
+<rect x="24" y="322" width="356" height="112" rx="13" fill="#e7f4ed" stroke="#d4ddee"/><text x="202" y="378.34" font-size="1" text-anchor="middle" font-weight="700" fill="#1c2943"></text>
+<rect x="30" y="337.5" width="344" height="27" rx="3" fill="#e7f4ed" stroke="none"/><text x="202" y="356.44" font-size="16" text-anchor="middle" font-weight="400" fill="#076748">HeadingEstimator · headingEstimator</text>
+<rect x="30" y="364.5" width="344" height="27" rx="3" fill="#e7f4ed" stroke="none"/><text x="202" y="384.8" font-size="20" text-anchor="middle" font-weight="700" fill="#076748">update()  /  latest()</text>
+<rect x="30" y="391.5" width="344" height="27" rx="3" fill="#e7f4ed" stroke="none"/><text x="202" y="411.12" font-size="18" text-anchor="middle" font-weight="400" fill="#076748">HeadingSample headingSample</text>
+<path d="M462 378 L380 378" stroke="#076748" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#r)" />
+<path d="M202 434 L202 496" stroke="#076748" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#r)" />
+<path d="M202 608 L202 634" stroke="#355497" stroke-width="2"   />
+<path d="M202 634 L535 634" stroke="#355497" stroke-width="2"   />
+<path d="M1078 608 L1078 669" stroke="#355497" stroke-width="2"   />
+<path d="M1078 669 L338 669" stroke="#355497" stroke-width="2"   />
+<path d="M338 669 L338 706" stroke="#355497" stroke-width="2"  marker-end="url(#f)" />
+<rect x="529" y="662" width="12" height="14" rx="3" fill="#fff" stroke="none"/><text x="535" y="669.34" font-size="1" text-anchor="middle" font-weight="700" fill="#355497"></text>
+<path d="M535 634 L535 706" stroke="#355497" stroke-width="2"  marker-end="url(#f)" />
+<rect x="681" y="637" width="215" height="26" rx="3" fill="#fff" stroke="none"/><text x="788.5" y="655.44" font-size="16" text-anchor="middle" font-weight="700" fill="#355497">requestedVelocity</text>
+<rect x="24" y="706" width="356" height="112" rx="13" fill="#edf2fc" stroke="#d4ddee"/><text x="202" y="762.34" font-size="1" text-anchor="middle" font-weight="700" fill="#1c2943"></text>
+<rect x="30" y="721.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="202" y="740.44" font-size="16" text-anchor="middle" font-weight="400" fill="#355497">LateralController · lateralController</text>
+<rect x="30" y="748.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="202" y="768.8" font-size="20" text-anchor="middle" font-weight="700" fill="#1c2943">lateralController.update()</text>
+<rect x="30" y="775.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="202" y="795.8" font-size="20" text-anchor="middle" font-weight="400" fill="#1c2943">velocity.rightMps</text>
+<rect x="462" y="706" width="356" height="112" rx="13" fill="#edf2fc" stroke="#d4ddee"/><text x="640" y="762.34" font-size="1" text-anchor="middle" font-weight="700" fill="#1c2943"></text>
+<rect x="468" y="721.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="640" y="740.44" font-size="16" text-anchor="middle" font-weight="400" fill="#355497">MecanumKinematics.cpp</text>
+<rect x="468" y="748.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="640" y="768.8" font-size="20" text-anchor="middle" font-weight="700" fill="#1c2943">mecanumTargets()</text>
+<rect x="468" y="775.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="640" y="795.8" font-size="20" text-anchor="middle" font-weight="400" fill="#1c2943">current.targetRpm</text>
+<rect x="900" y="706" width="356" height="112" rx="13" fill="#edf2fc" stroke="#d4ddee"/><text x="1078" y="762.34" font-size="1" text-anchor="middle" font-weight="700" fill="#1c2943"></text>
+<rect x="906" y="721.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="1078" y="740.44" font-size="16" text-anchor="middle" font-weight="400" fill="#355497">WheelController · wheels[i]</text>
+<rect x="906" y="748.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="1078" y="768.8" font-size="20" text-anchor="middle" font-weight="700" fill="#1c2943">wheel.update()</text>
+<rect x="906" y="775.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="1078" y="795.8" font-size="20" text-anchor="middle" font-weight="400" fill="#1c2943">wheel.measuredRpm()</text>
+<path d="M380 762 L462 762" stroke="#355497" stroke-width="2"  marker-end="url(#f)" />
+<path d="M818 762 L900 762" stroke="#355497" stroke-width="2"  marker-end="url(#f)" />
+<rect x="24" y="905" width="356" height="112" rx="13" fill="#e7f4ed" stroke="#d4ddee"/><text x="202" y="961.34" font-size="1" text-anchor="middle" font-weight="700" fill="#1c2943"></text>
+<rect x="30" y="920.5" width="344" height="27" rx="3" fill="#e7f4ed" stroke="none"/><text x="202" y="939.44" font-size="16" text-anchor="middle" font-weight="400" fill="#076748">WheelEncoders.c · encoder_count</text>
+<rect x="30" y="947.5" width="344" height="27" rx="3" fill="#e7f4ed" stroke="none"/><text x="202" y="967.8" font-size="20" text-anchor="middle" font-weight="700" fill="#076748">WheelEncoders_ReadCount(i)</text>
+<rect x="30" y="974.5" width="344" height="27" rx="3" fill="#e7f4ed" stroke="none"/><text x="202" y="994.8" font-size="20" text-anchor="middle" font-weight="400" fill="#076748">positions[i]</text>
+<rect x="462" y="905" width="356" height="112" rx="13" fill="#e7f4ed" stroke="#d4ddee"/><text x="640" y="961.34" font-size="1" text-anchor="middle" font-weight="700" fill="#1c2943"></text>
+<rect x="468" y="920.5" width="344" height="27" rx="3" fill="#e7f4ed" stroke="none"/><text x="640" y="939.44" font-size="16" text-anchor="middle" font-weight="400" fill="#076748">app_main.cpp</text>
+<rect x="468" y="947.5" width="344" height="27" rx="3" fill="#e7f4ed" stroke="none"/><text x="640" y="967.8" font-size="20" text-anchor="middle" font-weight="700" fill="#076748">readEncoders()</text>
+<rect x="468" y="974.5" width="344" height="27" rx="3" fill="#e7f4ed" stroke="none"/><text x="640" y="994.8" font-size="20" text-anchor="middle" font-weight="400" fill="#076748">EncoderCounts positions</text>
+<path d="M380 961 L462 961" stroke="#076748" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#r)" />
+<path d="M640 905 L640 862" stroke="#076748" stroke-width="2" stroke-dasharray="7 5"  />
+<path d="M640 862 L340 862" stroke="#076748" stroke-width="2" stroke-dasharray="7 5"  />
+<path d="M340 862 L340 818" stroke="#076748" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#r)" />
+<path d="M640 862 L940 862" stroke="#076748" stroke-width="2" stroke-dasharray="7 5"  />
+<path d="M940 862 L940 818" stroke="#076748" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#r)" />
+<path d="M202 434 L202 453" stroke="#076748" stroke-width="2" stroke-dasharray="7 5"  />
+<path d="M202 453 L9 453" stroke="#076748" stroke-width="2" stroke-dasharray="7 5"  />
+<path d="M9 453 L9 762" stroke="#076748" stroke-width="2" stroke-dasharray="7 5"  />
+<path d="M9 762 L24 762" stroke="#076748" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#r)" />
+<rect x="900" y="905" width="356" height="112" rx="13" fill="#edf2fc" stroke="#d4ddee"/><text x="1078" y="961.34" font-size="1" text-anchor="middle" font-weight="700" fill="#1c2943"></text>
+<rect x="906" y="920.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="1078" y="939.44" font-size="16" text-anchor="middle" font-weight="400" fill="#355497">MecanumChassis::update()</text>
+<rect x="906" y="947.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="1078" y="967.8" font-size="20" text-anchor="middle" font-weight="700" fill="#1c2943">current.duty[i]</text>
+<rect x="906" y="974.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="1078" y="994.8" font-size="20" text-anchor="middle" font-weight="400" fill="#1c2943">current.measuredRpm[i]</text>
+<path d="M1078 818 L1078 905" stroke="#355497" stroke-width="2"  marker-end="url(#f)" />
+<path d="M1078 1017 L1078 1112" stroke="#355497" stroke-width="2"  marker-end="url(#f)" />
+<rect x="900" y="1112" width="356" height="112" rx="13" fill="#edf2fc" stroke="#d4ddee"/><text x="1078" y="1168.34" font-size="1" text-anchor="middle" font-weight="700" fill="#1c2943"></text>
+<rect x="906" y="1127.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="1078" y="1146.44" font-size="16" text-anchor="middle" font-weight="400" fill="#355497">MecanumChassis · chassis</text>
+<rect x="906" y="1154.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="1078" y="1174.8" font-size="20" text-anchor="middle" font-weight="700" fill="#1c2943">chassis.state()</text>
+<rect x="906" y="1181.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="1078" y="1201.8" font-size="20" text-anchor="middle" font-weight="400" fill="#1c2943">const ChassisState &amp;state</text>
+<rect x="462" y="1112" width="356" height="112" rx="13" fill="#edf2fc" stroke="#d4ddee"/><text x="640" y="1168.34" font-size="1" text-anchor="middle" font-weight="700" fill="#1c2943"></text>
+<rect x="468" y="1127.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="640" y="1146.44" font-size="16" text-anchor="middle" font-weight="400" fill="#355497">app_main.cpp</text>
+<rect x="468" y="1154.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="640" y="1174.8" font-size="20" text-anchor="middle" font-weight="700" fill="#1c2943">applyOutputs()</text>
+<rect x="468" y="1181.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="640" y="1201.8" font-size="20" text-anchor="middle" font-weight="400" fill="#1c2943">state.duty[i]</text>
+<rect x="24" y="1112" width="356" height="112" rx="13" fill="#edf2fc" stroke="#d4ddee"/><text x="202" y="1168.34" font-size="1" text-anchor="middle" font-weight="700" fill="#1c2943"></text>
+<rect x="30" y="1127.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="202" y="1146.44" font-size="16" text-anchor="middle" font-weight="400" fill="#355497">MotorOutput.c</text>
+<rect x="30" y="1154.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="202" y="1174.8" font-size="20" text-anchor="middle" font-weight="700" fill="#1c2943">MotorOutput_Set()</text>
+<rect x="30" y="1181.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="202" y="1201.8" font-size="20" text-anchor="middle" font-weight="400" fill="#1c2943">index  ·  duty</text>
+<path d="M900 1168 L818 1168" stroke="#355497" stroke-width="2"  marker-end="url(#f)" />
+<path d="M462 1168 L380 1168" stroke="#355497" stroke-width="2"  marker-end="url(#f)" />
+<rect x="900" y="1295" width="356" height="112" rx="13" fill="#edf2fc" stroke="#d4ddee"/><text x="1078" y="1351.34" font-size="1" text-anchor="middle" font-weight="700" fill="#1c2943"></text>
+<rect x="906" y="1310.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="1078" y="1329.44" font-size="16" text-anchor="middle" font-weight="400" fill="#355497">WheelTelemetry.cpp</text>
+<rect x="906" y="1337.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="1078" y="1357.8" font-size="20" text-anchor="middle" font-weight="700" fill="#1c2943">publishWheelSpeeds()</text>
+<rect x="906" y="1364.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="1078" y="1383.78" font-size="17" text-anchor="middle" font-weight="400" fill="#1c2943">state · heading · gyroZDegreesPerSecond</text>
+<rect x="462" y="1295" width="356" height="112" rx="13" fill="#edf2fc" stroke="#d4ddee"/><text x="640" y="1351.34" font-size="1" text-anchor="middle" font-weight="700" fill="#1c2943"></text>
+<rect x="468" y="1310.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="640" y="1329.44" font-size="16" text-anchor="middle" font-weight="400" fill="#355497">publishWheelSpeeds()</text>
+<rect x="468" y="1337.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="640" y="1357.8" font-size="20" text-anchor="middle" font-weight="700" fill="#1c2943">std::snprintf()</text>
+<rect x="468" y="1364.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="640" y="1384.8" font-size="20" text-anchor="middle" font-weight="400" fill="#1c2943">report  ·  count</text>
+<rect x="24" y="1295" width="356" height="112" rx="13" fill="#edf2fc" stroke="#d4ddee"/><text x="202" y="1351.34" font-size="1" text-anchor="middle" font-weight="700" fill="#1c2943"></text>
+<rect x="30" y="1310.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="202" y="1329.44" font-size="16" text-anchor="middle" font-weight="400" fill="#355497">BluetoothSerial.c</text>
+<rect x="30" y="1337.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="202" y="1357.8" font-size="20" text-anchor="middle" font-weight="700" fill="#1c2943">BluetoothSerial_Send()</text>
+<rect x="30" y="1364.5" width="344" height="27" rx="3" fill="#edf2fc" stroke="none"/><text x="202" y="1384.8" font-size="20" text-anchor="middle" font-weight="400" fill="#1c2943">report  ·  length</text>
+<path d="M1078 1224 L1078 1295" stroke="#355497" stroke-width="2"  marker-end="url(#f)" />
+<path d="M900 1351 L818 1351" stroke="#355497" stroke-width="2"  marker-end="url(#f)" />
+<path d="M462 1351 L380 1351" stroke="#355497" stroke-width="2"  marker-end="url(#f)" />
+<rect x="508" y="1460" width="610" height="36" rx="3" fill="#e7f4ed" stroke="none"/><text x="813" y="1484.46" font-size="19" text-anchor="middle" font-weight="700" fill="#076748">App_Loop()  ·  headingSample, imu_gyro_z_dps, nowMs</text>
+<path d="M1078 1460 L1078 1407" stroke="#076748" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#r)" /></g></svg>

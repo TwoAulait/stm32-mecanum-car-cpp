@@ -1,0 +1,29 @@
+# Local builds and IDE state
+build/
+cmake-build-*/
+mx.scratch
+.settings/
+.mxproject
+CMakeUserPresets.json
+.cache/
+.DS_Store
+Thumbs.db
+/App.zip
+*.elf
+*.hex
+*.map
+*.apk
+*.idsig
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+.env
+local.properties
+
+# Superseded diagram drafts kept locally
+/docs/技术文档-更新/图片和附件/调用时序图.*
+/docs/技术文档-更新/图片和附件/固件对象与数据流.*
+/docs/技术文档-更新/图片和附件/主循环*
+/docs/技术文档-更新/图片和附件/software-dependencies.png

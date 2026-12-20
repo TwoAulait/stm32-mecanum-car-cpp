@@ -1,0 +1,19 @@
+<resources>
+    <style name="CarTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#455A9C</item>
+        <item name="android:windowBackground">#F1F0FA</item>
+        <item name="android:statusBarColor">#F1F0FA</item>
+        <item name="android:navigationBarColor">#F1F0FA</item>
+    </style>
+    <style name="CarDialog" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">@drawable/dialog_surface</item>
+        <item name="android:colorBackground">#FDFBFF</item>
+        <item name="android:colorAccent">#455A9C</item>
+        <item name="android:textColorPrimary">#202336</item>
+        <item name="android:textColorSecondary">#45495C</item>
+        <item name="android:backgroundDimAmount">0.32</item>
+        <item name="android:windowMinWidthMinor">88%</item>
+    </style>
+</resources>

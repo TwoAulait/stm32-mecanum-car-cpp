@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <group android:pivotX="54" android:pivotY="54" android:scaleX="0.75" android:scaleY="0.75"
+        android:translateY="-1.125">
+    <!-- 车身与前向标记。 -->
+    <path android:fillColor="#455A9C"
+        android:pathData="M47,34 H61 Q68,34 68,41 V70 Q68,77 61,77 H47 Q40,77 40,70 V41 Q40,34 47,34 Z"/>
+    <path android:fillColor="#AABAEA"
+        android:pathData="M49,42 H59 Q62,42 62,45 V65 Q62,69 59,69 H49 Q46,69 46,65 V45 Q46,42 49,42 Z"/>
+    <path android:fillColor="#FDFBFF" android:pathData="M54,46 L49,53 H59 Z"/>
+    <!-- 四个麦轮，前后与左右镜像。 -->
+    <path android:fillColor="#34394D"
+        android:pathData="M34,36 H39 Q42,36 42,39 V49 Q42,52 39,52 H34 Q31,52 31,49 V39 Q31,36 34,36 Z
+                          M69,36 H74 Q77,36 77,39 V49 Q77,52 74,52 H69 Q66,52 66,49 V39 Q66,36 69,36 Z
+                          M34,59 H39 Q42,59 42,62 V72 Q42,75 39,75 H34 Q31,75 31,72 V62 Q31,59 34,59 Z
+                          M69,59 H74 Q77,59 77,62 V72 Q77,75 74,75 H69 Q66,75 66,72 V62 Q66,59 69,59 Z"/>
+    <path android:strokeColor="#D0DAF7" android:strokeWidth="1.7" android:strokeLineCap="round"
+        android:pathData="M33.5,39 L39.5,43 M33.5,45 L39.5,49 M68.5,43 L74.5,39 M68.5,49 L74.5,45
+                          M33.5,66 L39.5,62 M33.5,72 L39.5,68 M68.5,62 L74.5,66 M68.5,68 L74.5,72"/>
+    </group>
+    <!-- 右下角遥控器，和车轮之间保留空隙。 -->
+    <path android:fillColor="#455A9C"
+        android:pathData="M74.4,68.3 H79.1 Q81.5,68.3 81.5,70.7 V79.5 Q81.5,81.9 79.1,81.9 H74.4 Q72,81.9 72,79.5 V70.7 Q72,68.3 74.4,68.3 Z"/>
+    <path android:strokeColor="#FDFBFF" android:strokeWidth="1.05" android:strokeLineCap="round"
+        android:strokeLineJoin="round" android:fillColor="#00000000"
+        android:pathData="M74.5,71.6 L78.5,75.6 L76.5,77.6 V69.6 L78.5,71.6 L74.5,75.6"/>
+    <path android:fillColor="#D0DAF7"
+        android:pathData="M76.5,78.7 A0.75,0.75 0,1 1,76.5,80.2 A0.75,0.75 0,1 1,76.5,78.7 Z"/>
+</vector>
